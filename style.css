@@ -1,0 +1,619 @@
+/* RESET & GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-dark {
+    background-color: #2c4a46;
+    color: #fff;
+    border: 2px solid #2c4a46;
+}
+
+.btn-dark:hover {
+    background-color: #1f3633;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #2c4a46;
+    border: 2px solid #2c4a46;
+}
+
+.btn-outline:hover {
+    background-color: #2c4a46;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* HEADER & HERO */
+header {
+    padding: 60px 0 80px;
+    background: #f9f9f9;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    background-color: #eaf3f1;
+    color: #2c4a46;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-tag i {
+    margin-right: 8px;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    line-height: 1.2;
+    color: #1b1b1b;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.search-container {
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 30px;
+    padding: 5px 5px 5px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 350px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.search-box button {
+    border: none;
+    outline: none;
+    background: #2c4a46;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #1f3633;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.customer-reviews {
+    display: flex;
+    align-items: center;
+    background-color: #2c4a46;
+    padding: 8px 20px 8px 8px;
+    border-radius: 40px;
+    width: fit-content;
+    color: #fff;
+}
+
+.review-avatars {
+    display: flex;
+    align-items: center;
+}
+
+.review-avatars img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #2c4a46;
+    margin-right: -12px;
+}
+
+.review-avatars img:last-child {
+    margin-right: 0;
+}
+
+.review-stats {
+    margin-left: 15px;
+    font-size: 0.8rem;
+}
+
+.stars {
+    color: #ffc107;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    margin-bottom: 2px;
+}
+
+/* HERO IMAGE */
+.hero-image-wrapper {
+    flex: 1 1 45%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 300px;
+}
+
+.image-backdrop {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background-color: #2c4a46;
+    border-radius: 50%;
+    top: 20px;
+    right: 0;
+    z-index: 1;
+}
+
+.hero-main-image {
+    position: relative;
+    z-index: 2;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.hero-main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    background: #fff;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 3;
+}
+
+.badge .icon-circle {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.badge-delivery {
+    top: 40px;
+    left: 20px;
+}
+
+.badge-delivery .icon-circle {
+    background-color: #ffeb3b;
+}
+
+.badge-quality {
+    bottom: 40px;
+    right: 20px;
+}
+
+.badge-quality .icon-circle {
+    background-color: #4caf50;
+}
+
+/* FEATURES */
+.features-section {
+    padding: 60px 0;
+    background: #fff;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+    background: #f1f6f5;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4rem;
+    color: #2c4a46;
+    flex-shrink: 0;
+}
+
+.feature-text h4 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.feature-text p {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* DISHES */
+.dishes-section {
+    padding: 80px 0;
+    background: #f9f9f9;
+}
+
+.dishes-layout {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap-reverse;
+}
+
+.dishes-gallery {
+    flex: 1 1 45%;
+    display: flex;
+    gap: 20px;
+    min-width: 300px;
+    justify-content: center;
+}
+
+.dish-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    flex: 1;
+    padding: 15px;
+}
+
+.dish-image {
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.dish-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dish-info h3 {
+    font-size: 1rem;
+    margin-bottom: 2px;
+}
+
+.dish-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.rating {
+    font-size: 0.75rem;
+    background: #f1f6f5;
+    padding: 2px 8px;
+    border-radius: 10px;
+    color: #555;
+}
+
+.rating i {
+    color: #f7b731;
+}
+
+.dish-desc {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.dish-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.add-to-cart {
+    background: #2c4a46;
+    color: #fff;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #1f3633;
+}
+
+.dishes-content {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+
+.sub-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #2c4a46;
+    background: #eaf3f1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.dishes-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1b1b1b;
+}
+
+.dishes-content .description {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 30px;
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+/* CHEF SECTION */
+.chef-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.chef-layout {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.chef-content {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+
+.chef-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1b1b1b;
+}
+
+.chef-content .description {
+    font-size: 1rem;
+    color: #666;
+    max-width: 450px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.chef-credentials {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.credential-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cred-icon {
+    width: 45px;
+    height: 45px;
+    background: #f1f6f5;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #2c4a46;
+    font-size: 1.2rem;
+}
+
+.cred-text h4 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.cred-text p {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.chef-image-wrapper {
+    flex: 1 1 45%;
+    min-width: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.chef-image-backdrop {
+    position: absolute;
+    bottom: 0;
+    right: 20px;
+    width: 350px;
+    height: 350px;
+    background: #2c4a46;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.chef-image-wrapper img {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    height: auto;
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+footer {
+    background: #2c4a46;
+    color: #f0f0f0;
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 992px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-image-wrapper {
+        margin-top: 20px;
+    }
+    
+    .image-backdrop {
+        width: 300px;
+        height: 300px;
+        right: 50%;
+        transform: translateX(50%);
+    }
+    
+    .hero-main-image {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .badge-delivery {
+        top: 20px;
+        left: 10px;
+    }
+    
+    .badge-quality {
+        bottom: 20px;
+        right: 10px;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .dishes-layout {
+        flex-direction: column-reverse;
+    }
+    
+    .dishes-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .dish-card {
+        max-width: 280px;
+        width: 100%;
+    }
+    
+    .chef-layout {
+        flex-direction: column-reverse;
+    }
+    
+    .chef-image-backdrop {
+        width: 250px;
+        height: 250px;
+        right: 50%;
+        transform: translateX(50%);
+    }
+    
+    .chef-image-wrapper img {
+        width: 250px;
+    }
+}
